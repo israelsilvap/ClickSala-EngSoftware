@@ -1,4 +1,4 @@
-import "./TabelaIndex.module.css";
+import "./TabelaIndex.css";
 
 export function TabelaIndex() {
   const horarios = ["08h-10h", "10h-12h", "13h30-15h30", "15h30-17h30"];

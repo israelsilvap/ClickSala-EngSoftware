@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./FormDocente.module.css";
+import "./FormDocente.css";
 
 export function FormDocente() {
   const [nome, setNome] = useState("");
