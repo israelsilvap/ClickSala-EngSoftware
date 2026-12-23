@@ -3,7 +3,7 @@ import styles from "./../App.module.css";
 
 import { Link } from "react-router-dom";
 
-import iconVoltar from "./../assets/Voltar.svg";
+import iconVoltar from "./../assets/voltar.svg";
 import iconCamp from "./../assets/camp.jpg";
 
 export function Campus() {

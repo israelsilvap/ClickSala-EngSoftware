@@ -8,7 +8,7 @@ import { Modal2 } from "../components/Modal/Modal2";
 import { Modal3 } from "../components/Modal/Modal3";
 import { Modal4 } from "../components/Modal/Modal4";
 
-import iconVoltar from "./../assets/Voltar.svg";
+import iconVoltar from "./../assets/voltar.svg";
 import iconDocente from "./../assets/docente.svg";
 import iconDisc from "./../assets/image 1.svg";
 import iconTurma from "./../assets/iconTurma.svg";
