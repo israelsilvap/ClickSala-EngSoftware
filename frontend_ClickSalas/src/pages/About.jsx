@@ -11,7 +11,7 @@ import icon6 from "./../assets/dnilson.png";
 
 import { Link } from "react-router-dom";
 
-import iconVoltar from "./../assets/Voltar.svg";
+import iconVoltar from "./../assets/voltar.svg";
 
 export function About() {
   return (

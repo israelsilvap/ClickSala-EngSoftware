@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 
 import { Home } from "./pages/Home";
 import { About } from "./pages/About";
-import { BdPage } from "./pages/Bdpage";
+import { BdPage } from "./pages/BdPage";
 import { Campus } from "./pages/Campus";
 import { Index } from "./pages/Index";
 
